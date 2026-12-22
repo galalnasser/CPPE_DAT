@@ -35,6 +35,18 @@ The update check reads the version number of the latest release on this page. No
 ## Uninstall
 
 Windows **Settings → Apps → Installed apps → CPPE_DAT → Uninstall**. Your projects and settings are kept.
+## Terms of use
+
+CPPE_DAT is provided for research and teaching use only.
+
+- **Academic research and teaching:** free to use. Please acknowledge the author in any publication, thesis, report, presentation or course material that uses results or figures made with it, for example:
+  *"Data were analysed with CPPE_DAT (Galal Nasser, McGill University)."*
+- **Commercial use:** not permitted without a licence. This includes use by or for a company, paid services and contract work. Contact Galal Nasser to obtain a commercial licence before any such use.
+- **Redistribution:** share the link to this page, not copies of the setup file. The program may not be modified, resold or included in another product without written permission.
+
+The software is provided "as is", without warranty of any kind. The author is not liable for any loss or damage arising from its use. Check results that matter before you publish them.
+
+© Galal Nasser. All rights reserved.
 
 ## Contact
 
