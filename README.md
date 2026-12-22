@@ -38,4 +38,4 @@ Windows **Settings → Apps → Installed apps → CPPE_DAT → Uninstall**. You
 
 ## Contact
 
-Questions and problems: open an [issue](../../issues), or contact GN, McGill CPPE.
+Questions and problems: open an [issue](../../issues), or contact Galal Nasser, McGill CPPE.
